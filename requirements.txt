@@ -158,3 +158,9 @@ xsdata==26.2
 yarl==1.22.0
 zarr==2.15.0
 zipp==3.23.0
+
+# Packages imported by the notebooks that were missing above
+cellpose>=3.0,<4.0   # notebooks use CellposeModel(model_type='nuclei'), changed in v4
+scikit-learn>=1.5
+seaborn>=0.13
+umap-learn>=0.5

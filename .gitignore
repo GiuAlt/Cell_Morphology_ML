@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw microscopy data and generated outputs (not part of the repo)
+CompoundsData/
+*.czi
+*.tif
+*.tiff
+*.npz
+*.pt
+*.pth
